@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-11-23T12:16:41.821Z",
+  "generatedAt": "2026-12-10T20:04:13.325Z",
   "skills": [
     {
       "id": "common-accessibility",
@@ -164,8 +164,19 @@
   "releases": [
     {
       "name": "brainforge-companion",
-      "latest": "0.3.9",
+      "latest": "0.3.10",
       "versions": [
+        {
+          "version": "0.3.10",
+          "tag": "v0.3.10",
+          "publishedAt": "2026-12-10T17:39:29Z",
+          "asset": {
+            "name": "brainforge-companion-0.3.10.vsix",
+            "size": 1077722,
+            "sha256": "0e33d552c8d624b44f51808efbc3eab4345ed2bafd5eb5cf50a5fe5bc6f1e9a7",
+            "assetId": 861511962
+          }
+        },
         {
           "version": "0.3.9",
           "tag": "v0.3.9",
@@ -263,17 +274,6 @@
             "size": 995633,
             "sha256": "672489fcbf0d5a44b8616ef2000348509778180dcc7c6a01fd44f85a15255a32",
             "assetId": 750472376
-          }
-        },
-        {
-          "version": "0.3.0",
-          "tag": "v0.3.0",
-          "publishedAt": "2026-11-14T23:20:57Z",
-          "asset": {
-            "name": "brainforge-companion-0.3.0.vsix",
-            "size": 994232,
-            "sha256": "5acc702629ea73fa5a2458b6dc4b70dab55b7462e466b5f8e66bacb024716dc2",
-            "assetId": 749102188
           }
         }
       ]
